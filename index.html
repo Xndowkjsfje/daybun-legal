@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daybun</title><meta name="color-scheme" content="light dark"><style>
+@font-face{font-family:Fredoka;font-weight:400;src:url(fonts/Fredoka-Regular.ttf)}
+@font-face{font-family:Fredoka;font-weight:600;src:url(fonts/Fredoka-SemiBold.ttf)}
+:root{--bg:#FFF7EC;--surface:#FFFFFF;--surface2:#FBEEDC;--ink:#2E1F16;--ink2:#6E5847;--toast:#E9A23B;--toastInk:#9A5A0E;--line:#F4E2C9}
+@media (prefers-color-scheme:dark){:root{--bg:#1A1512;--surface:#231C18;--surface2:#2C241F;--ink:#F3EAE0;--ink2:#BBAC9E;--toast:#D9A450;--toastInk:#E3B672;--line:#3A302A}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 Fredoka,-apple-system,system-ui,sans-serif;overflow-wrap:anywhere}
+main{max-width:640px;margin:0 auto;padding:20px 18px 48px}
+.top{display:flex;align-items:center;gap:10px;margin:4px 0 18px;text-decoration:none;color:var(--ink)}
+.bun{width:36px;height:36px;border-radius:12px;background:var(--toast);display:grid;place-items:center}
+.bun i{width:16px;height:6px;border-radius:6px;background:var(--surface);display:block}
+.top b{font-weight:600;font-size:22px}
+h1{font-weight:600;font-size:30px;line-height:1.15;margin:6px 0 4px}
+.upd{color:var(--ink2);font-size:15px;margin:0 0 18px}
+.card{background:var(--surface);border-radius:20px;padding:4px 18px 10px;margin:0 0 12px;border:1px solid var(--line)}
+h2{font-weight:600;font-size:20px;margin:14px 0 6px}
+p,li{margin:6px 0}ul{padding-left:20px;margin:6px 0}
+li::marker{color:var(--toast)}
+strong{font-weight:600}a{color:var(--toastInk);font-weight:600}
+.links{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+.links a{background:var(--surface2);border-radius:14px;padding:10px 16px;text-decoration:none}
+footer{color:var(--ink2);font-size:14px;margin-top:26px;text-align:center}</style></head>
+<body><main>
+<a class="top" href="index.html"><span class="bun"><i></i></span><b>Daybun</b></a>
+<h1>Daybun</h1>
+<p class="upd">Privacy policy and terms for the Daybun app.</p>
+
+<div class="links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></div>
+<footer>Daybun · Made for students</footer>
+</main></body></html>
